@@ -1,0 +1,12 @@
+{
+  "name": "xingyanzhai-poetry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node scripts/import-docx.mjs",
+    "serve": "node scripts/serve.mjs",
+    "video": "node scripts/make-video.mjs",
+    "test": "node scripts/import-docx.mjs --check && node scripts/test-site.mjs"
+  }
+}

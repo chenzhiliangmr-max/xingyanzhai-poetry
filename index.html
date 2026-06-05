@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>醒砚斋吟草</title>
+    <meta name="description" content="陳義慶個人詩詞集《醒硯齋吟草》" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="主导航">
+        <div class="nav-links">
+          <a href="#catalog">目录</a>
+          <a href="#author">作者</a>
+          <a href="#search">检索</a>
+          <div class="font-switcher" aria-label="字体切换">
+            <button type="button" data-font-option="fangsong" aria-pressed="true">仿宋</button>
+            <button type="button" data-font-option="ming" aria-pressed="false">明体</button>
+            <button type="button" data-font-option="kai-song" aria-pressed="false">楷宋</button>
+          </div>
+          <button class="music-toggle compact" type="button" data-music-toggle aria-pressed="false">
+            听琴
+          </button>
+          <select class="music-select" data-music-select aria-label="中國古典音樂選擇">
+            <option value="gaoshan">高山流水</option>
+            <option value="yuzhou">漁舟唱晚</option>
+            <option value="pingsha">平沙落雁</option>
+          </select>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img class="hero-art" src="assets/hero-ink.png" alt="水墨山水横幅" />
+        <div class="hero-inner">
+          <p class="eyebrow">敖江散人 诗词集</p>
+          <h1>醒硯齋吟草</h1>
+          <p class="hero-copy">
+            墨淡處見山河，題詠間存歲月。輯錄敖江散人先生詩詞，以清雅版式呈現，便於靜讀與檢索。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog">入目录</a>
+            <a class="button ghost" href="#featured">读精选</a>
+            <button class="button ghost music-toggle" type="button" data-music-toggle aria-pressed="false">
+              听古乐
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary-band" aria-label="诗集概览">
+        <div class="summary-item">
+          <strong id="poem-count">--</strong>
+          <span>首诗词</span>
+        </div>
+        <div class="summary-item">
+          <strong id="category-count">--</strong>
+          <span>类题材</span>
+        </div>
+        <div class="summary-item">
+          <strong>汇编</strong>
+          <span>卷中诗作</span>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-heading">
+          <p class="eyebrow">卷首清览</p>
+          <h2>精选诗作</h2>
+        </div>
+        <div class="featured-grid" id="featured-list"></div>
+      </section>
+
+      <section class="section catalog-section" id="catalog">
+        <div class="section-heading">
+          <p class="eyebrow">按题寻章</p>
+          <h2>诗集目录</h2>
+        </div>
+
+        <div class="catalog-tools" id="search">
+          <label class="search-box">
+            <span>检索</span>
+            <input id="search-input" type="search" placeholder="输入题名、诗句、注释或题材" />
+          </label>
+          <div class="category-tabs" id="category-tabs" aria-label="题材筛选"></div>
+        </div>
+
+        <div class="reader-layout">
+          <aside class="catalog-list" id="catalog-list" aria-label="诗作目录"></aside>
+          <article class="poem-reader" id="poem-reader" tabindex="-1"></article>
+        </div>
+      </section>
+
+      <section class="section author-section" id="author">
+        <div class="author-panel">
+          <div>
+            <p class="eyebrow">作者小傳</p>
+            <h2>陳義慶</h2>
+          </div>
+          <p id="author-bio"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="#top">回到卷首</a>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

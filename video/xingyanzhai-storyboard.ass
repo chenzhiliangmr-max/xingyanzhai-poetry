@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Seal,FangSong,38,&H00322F9B,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,120,120,90,1
+Style: Title,KaiTi,128,&H001F1712,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,3,0,1,0,0,7,120,120,90,1
+Style: Large,KaiTi,78,&H00242D36,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,100,100,60,1
+Style: Body,FangSong,42,&H00352B22,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,120,120,80,1
+Style: Poem,FangSong,46,&H00251E18,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,120,120,80,1
+Style: PoemCenter,FangSong,46,&H00251E18,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,120,120,80,1
+Style: Small,FangSong,34,&H005A4D41,&H000000FF,&H00F4EEE2,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,120,120,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.70,0:00:05.40,Seal,,0,0,0,,{\pos(140,180)}敖江散人  詩詞集
+Dialogue: 0,0:00:01.00,0:00:05.80,Title,,0,0,0,,{\pos(140,300)}醒硯齋吟草
+Dialogue: 0,0:00:02.70,0:00:06.00,Body,,0,0,0,,{\pos(145,510)}墨淡處見山河，題詠間存歲月。
+Dialogue: 0,0:00:06.20,0:00:10.00,Large,,0,0,0,,{\pos(960,245)}卷中詩作 151 首
+Dialogue: 0,0:00:06.80,0:00:10.20,Body,,0,0,0,,{\pos(680,420)}家國時事・山水紀游・節令咏懷\N師友唱和・咏物題畫
+Dialogue: 0,0:00:10.40,0:00:15.20,Large,,0,0,0,,{\pos(960,285)}迎來海西面貌新
+Dialogue: 0,0:00:11.50,0:00:16.50,PoemCenter,,0,0,0,,{\pos(960,515)}旗舞海空神州旺，中樞決策力千鈞。\N雄心大業規劃定，宏偉藍圖巨卷陳。\N改革經年民富足，騰飛歲月國長春。\N高科統帥催繁盛，迎來海西面貌新。
+Dialogue: 0,0:00:16.80,0:00:20.80,Large,,0,0,0,,{\pos(230,260)}作者小傳
+Dialogue: 0,0:00:17.70,0:00:21.80,Body,,0,0,0,,{\pos(245,420)}陳義慶，福建連江人，號敖江散人。\N福建省美術家協會會員，福建省詩詞學會會員。
+Dialogue: 0,0:00:21.90,0:00:25.30,Large,,0,0,0,,{\pos(960,405)}一卷清吟，半生山河
+Dialogue: 0,0:00:22.80,0:00:25.60,Small,,0,0,0,,{\pos(960,540)}醒硯齋吟草
